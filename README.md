@@ -64,5 +64,181 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ViceVox is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://vicevox.com
+ViceVox provides a social media AI platform that automates content creation, engagement, and customer interaction across major networks. It answers comments, likes posts, and remembers brand voice, offering tools for agencies and brands to streamline posting, handle DMs, and generate personalized replies in real time.
+
+**Areas:** AI Agents · Developer Tools
+
+## ViceVox on APIs.io
+
+Everything profiled for ViceVox is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vicevox/](https://apis.io/providers/vicevox/)** — or go straight to one of the APIs or properties below.
+
+### APIs (39)
+
+- [ViceVox Accounts API](https://apis.io/apis/vicevox/vicevox-accounts-api/) — Add, sign in, check and remove accounts.
+- [ViceVox Actions API](https://apis.io/apis/vicevox/vicevox-actions-api/) — Everything an account does. One shape for every action.
+- [ViceVox Agency API](https://apis.io/apis/vicevox/vicevox-agency-api/) — The clients of an agency, its overview, and the capacity and use of its people.
+- [ViceVox Alerts API](https://apis.io/apis/vicevox/vicevox-alerts-api/) — Subscribe to likes, replies, messages, timeline posts, search results and more, and read them by list or long poll.
+- [ViceVox Analytics API](https://apis.io/apis/vicevox/vicevox-analytics-api/) — The counts that ViceVox read from the platforms' pages: snapshots, series, a summary, a CSV export and the best times to post. Needs `analytics_read`.
+- [ViceVox API Keys API](https://apis.io/apis/vicevox/vicevox-api-keys-api/) — Make, rotate and revoke API keys. A signed-in person only.
+- [ViceVox Approvals API](https://apis.io/apis/vicevox/vicevox-approvals-api/) — Approval policies and requests: reviewers in the workspace, and outside reviewers with a review link.
+- [ViceVox Audit API](https://apis.io/apis/vicevox/vicevox-audit-api/) — The organization's audit trail: who changed what, and when. Needs `audit_read`.
+- [ViceVox Billing API](https://apis.io/apis/vicevox/vicevox-billing-api/) — Plans, usage and the subscription.
+- [ViceVox Campaigns API](https://apis.io/apis/vicevox/vicevox-campaigns-api/) — The campaigns of a workspace and their deliverables.
+- [ViceVox Catalog API](https://apis.io/apis/vicevox/vicevox-catalog-api/) — Platforms and their state now.
+- [ViceVox Chat API](https://apis.io/apis/vicevox/vicevox-chat-api/) — The chat of the web app: an agent that acts for the signed-in person. A signed-in person only.
+- [ViceVox Comments API](https://apis.io/apis/vicevox/vicevox-comments-api/) — Comments on content, internal or for the client. Reply, mention, resolve.
+- [ViceVox Content API](https://apis.io/apis/vicevox/vicevox-content-api/) — The posts of the calendar: write, schedule, import, copy, archive, and the revisions of each post.
+- [ViceVox Engagement API](https://apis.io/apis/vicevox/vicevox-engagement-api/) — Accounts that like, repost, bookmark or follow by themselves on a pattern, deciding post by post with a model.
+- [ViceVox Events API](https://apis.io/apis/vicevox/vicevox-events-api/) — Every event webhooks carry, kept 30 days: read them by list or long poll without a webhook. Needs `integrations_manage`.
+- [ViceVox Feedback API](https://apis.io/apis/vicevox/vicevox-feedback-api/) — Report a bug or a missing capability.
+- [ViceVox Free Tools API](https://apis.io/apis/vicevox/vicevox-free-tools-api/) — The free AI tools of `vicevox.com/tools`, with no sign-in.
+- [ViceVox Identities API](https://apis.io/apis/vicevox/vicevox-identities-api/) — The accounts of one person or brand: one browser, one proxy, one device.
+- [ViceVox Inbox API](https://apis.io/apis/vicevox/vicevox-inbox-api/) — The messages, replies, mentions and quotes the alerts collect, in threads. Read, assign, draft and reply.
+- [ViceVox Live API](https://apis.io/apis/vicevox/vicevox-live-api/) — Live browsers and sign-in links.
+- [ViceVox Me API](https://apis.io/apis/vicevox/vicevox-me-api/) — The signed-in person: profile, password, sessions and organizations.
+- [ViceVox Media API](https://apis.io/apis/vicevox/vicevox-media-api/) — Upload images, videos and PDFs, or import them from a URL, for the `media` of an action. Writes need `content_write`, reads `content_read`.
+- [ViceVox Members API](https://apis.io/apis/vicevox/vicevox-members-api/) — The members of the organization and their invitations.
+- [ViceVox Memory API](https://apis.io/apis/vicevox/vicevox-memory-api/) — What an identity knows, and what its accounts said and heard. Recall before acting; remember what a later answer needs.
+- [ViceVox Notifications API](https://apis.io/apis/vicevox/vicevox-notifications-api/) — Notifications in the app, by email, by push and in Slack.
+- [ViceVox OAuth API](https://apis.io/apis/vicevox/vicevox-oauth-api/) — The consent page of MCP clients and the connected apps. A signed-in person only.
+- [ViceVox Organization API](https://apis.io/apis/vicevox/vicevox-organization-api/) — The organization: its profile, an export of its data, and closing it.
+- [ViceVox Publishing API](https://apis.io/apis/vicevox/vicevox-publishing-api/) — When and how posts go out: posting schedules, link tracking, and attempts with an unknown result.
+- [ViceVox Recurrence API](https://apis.io/apis/vicevox/vicevox-recurrence-api/) — Content that repeats daily, weekly or monthly: read the series and their occurrences, pause, resume or cancel them.
+- [ViceVox Reports API](https://apis.io/apis/vicevox/vicevox-reports-api/) — Saved reports of analytics, their emails and their share links. Writes need `reports_manage`, summaries `analytics_read`.
+- [ViceVox Rss API](https://apis.io/apis/vicevox/vicevox-rss-api/) — RSS feeds that become posts or drafts by themselves. Needs `automations_manage` and `content_write`.
+- [ViceVox Sign In API](https://apis.io/apis/vicevox/vicevox-sign-in-api/) — Register, sign in and out, reset a password and change the organization of the session.
+- [ViceVox Tags API](https://apis.io/apis/vicevox/vicevox-tags-api/) — The tags of a workspace's content. Reads need `content_read`, writes `content_write`.
+- [ViceVox Templates API](https://apis.io/apis/vicevox/vicevox-templates-api/) — Reusable content: sets, signatures, prompts and replies, with one default for each kind and platform.
+- [ViceVox Time Entries API](https://apis.io/apis/vicevox/vicevox-time-entries-api/) — The time that people spend on the work of a workspace.
+- [ViceVox Two Factor API](https://apis.io/apis/vicevox/vicevox-two-factor-api/) — Two-factor sign-in with TOTP codes and recovery codes. A signed-in person only.
+- [ViceVox Webhooks API](https://apis.io/apis/vicevox/vicevox-webhooks-api/) — Send events to an HTTPS URL, signed with the webhook's secret. Needs `integrations_manage`.
+- [ViceVox Workspaces API](https://apis.io/apis/vicevox/vicevox-workspaces-api/) — List the workspaces of a key. Pause a workspace: stop every new write of its accounts. A signed-in person resumes it.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ViceVox Agentic Access](https://apis.io/agentic-access/vicevox/vicevox-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AccountView](https://apis.io/schemas/vicevox/vicevox-account-view/)
+- [ActionView](https://apis.io/schemas/vicevox/vicevox-action-view/)
+- [CreateEngagementRequest](https://apis.io/schemas/vicevox/vicevox-create-engagement-request/)
+- [DecisionView](https://apis.io/schemas/vicevox/vicevox-decision-view/)
+- [EngagementView](https://apis.io/schemas/vicevox/vicevox-engagement-view/)
+- [MemoryView](https://apis.io/schemas/vicevox/vicevox-memory-view/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vicevox Context](https://apis.io/jsonld/vicevox/vicevox-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ViceVox API Rules](https://apis.io/rules/vicevox/vicevox-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ViceVox Authentication](https://apis.io/security/vicevox/vicevox-authentication/)
+- [ViceVox Domain Security](https://apis.io/security/vicevox/vicevox-domain-security/)
+- [ViceVox Vulnerability Disclosure](https://apis.io/security/vicevox/vicevox-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ViceVox Plans Pricing](https://apis.io/plans/vicevox/vicevox-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ViceVox Rate Limits](https://apis.io/rate-limits/vicevox/vicevox-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vicevox.com)
+- [Documentation](https://api.vicevox.com/v1/openapi.json)
+- [Getting started](https://vicevox.com/docs/quickstart)
+- [Pricing](https://vicevox.com/pricing)
+- [Support](https://vicevox.com/support)
+- [Changelog](https://vicevox.com/changelog)
+- [Blog](https://vicevox.com/blog)
+- [Security](https://vicevox.com/legal/security)
+- [Terms of service](https://vicevox.com/legal/terms)
+- [Privacy policy](https://vicevox.com/legal/privacy)
+- [Status](https://vicevox.com/status)
+
+## API Evangelist rating
+
+**Kin Score 68.4** — exemplar · rubric 0.30.0 · scored 2026-12-15
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 65.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 63.8 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 59.1 |
+
+**Agent readiness 60.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vicevox/](https://apis.io/providers/vicevox/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ViceVox: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vicevox/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
