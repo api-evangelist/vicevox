@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ViceVox provides a social media AI platform that automates content creation, engagement, and customer interaction across major networks. It answers comments, likes posts, and remembers brand voice, offering tools for agencies and brands to streamline posting, handle DMs, and generate personalized replies in real time.
+ViceVox is social media management for AI agents, enabling agents to post, reply, like, and send DMs across 43 platforms. It offers tools for agencies, creators, and businesses to automate content creation, schedule posts, manage engagements, and maintain brand voice, with approval policies, role‑based API key scopes, and audit trails for control.
 
-**Areas:** AI Agents · Developer Tools
+**Areas:** AI Agents · Developer Tools · Social Media · MCP API
 
 ## ViceVox on APIs.io
 
@@ -124,16 +124,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ViceVox Agentic Access](https://apis.io/agentic-access/vicevox/vicevox-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (126)
 
 The data models the API reads and writes.
 
 - [AccountView](https://apis.io/schemas/vicevox/vicevox-account-view/)
 - [ActionView](https://apis.io/schemas/vicevox/vicevox-action-view/)
-- [CreateEngagementRequest](https://apis.io/schemas/vicevox/vicevox-create-engagement-request/)
-- [DecisionView](https://apis.io/schemas/vicevox/vicevox-decision-view/)
-- [EngagementView](https://apis.io/schemas/vicevox/vicevox-engagement-view/)
-- [MemoryView](https://apis.io/schemas/vicevox/vicevox-memory-view/)
+- [AlertEventList](https://apis.io/schemas/vicevox/vicevox-alert-event-list/)
+- [AlertList](https://apis.io/schemas/vicevox/vicevox-alert-list/)
+- [AlertView](https://apis.io/schemas/vicevox/vicevox-alert-view/)
+- [AnalyticsOverview](https://apis.io/schemas/vicevox/vicevox-analytics-overview/)
+- [AnalyticsSeriesView](https://apis.io/schemas/vicevox/vicevox-analytics-series-view/)
+- [AnalyticsSnapshotPage](https://apis.io/schemas/vicevox/vicevox-analytics-snapshot-page/)
+- [AnalyticsSyncAccepted](https://apis.io/schemas/vicevox/vicevox-analytics-sync-accepted/)
+- [ApiKeyIssueResult](https://apis.io/schemas/vicevox/vicevox-api-key-issue-result/)
+- [ApiKeyPage](https://apis.io/schemas/vicevox/vicevox-api-key-page/)
+- [ApiKeyView](https://apis.io/schemas/vicevox/vicevox-api-key-view/)
+- [ApprovalPolicyView](https://apis.io/schemas/vicevox/vicevox-approval-policy-view/)
+- [ApprovalQueueItem](https://apis.io/schemas/vicevox/vicevox-approval-queue-item/)
+- [ApprovalRequestResult](https://apis.io/schemas/vicevox/vicevox-approval-request-result/)
+- [AuditEventPage](https://apis.io/schemas/vicevox/vicevox-audit-event-page/)
+- [AuthResponse](https://apis.io/schemas/vicevox/vicevox-auth-response/)
+- [AuthorizeDecision](https://apis.io/schemas/vicevox/vicevox-authorize-decision/)
+- [AuthorizeRedirect](https://apis.io/schemas/vicevox/vicevox-authorize-redirect/)
+- [AuthorizeView](https://apis.io/schemas/vicevox/vicevox-authorize-view/)
+- [BestTimes](https://apis.io/schemas/vicevox/vicevox-best-times/)
+- [CalendarEntry](https://apis.io/schemas/vicevox/vicevox-calendar-entry/)
+- [CampaignView](https://apis.io/schemas/vicevox/vicevox-campaign-view/)
+- [CancelResult](https://apis.io/schemas/vicevox/vicevox-cancel-result/)
+- [CapacityAllocationView](https://apis.io/schemas/vicevox/vicevox-capacity-allocation-view/)
+- …and 101 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -185,38 +205,38 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 68.4** — exemplar · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 60.6** — strong · rubric 0.30.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 65.1 |
-| Contract governance | 79.1 |
-| Operational transparency | 63.8 |
-| Developer ergonomics | 63.6 |
-| Access clarity | 59.1 |
+| Contract quality | 61.2 |
+| Contract governance | 22.0 |
+| Operational transparency | 66.7 |
+| Developer ergonomics | 51.8 |
+| Access clarity | 61.7 |
 
-**Agent readiness 60.2** — agent-native
+**Agent readiness 55.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
